@@ -5,13 +5,12 @@
 
 ### I am currently learning
 <ul>
-  <li>🧩 API Testing with Postman</li>
   <li>📋 Researching topics for my Master's thesis</li>
 </ul>
 
 ### Certifications
 <ul>
-  <li>BBST Test Design (April 2026)</li>
+  <li>BBST® Test Design (April 2026)</li>
   <li>BBST® Foundations (November 2025)</li>
   <li>ISTQB® Certified Tester Foundation Level (August 2025)</li>
 </ul>
@@ -21,18 +20,3 @@
 
 ### Fun fact
 <p>📓 I originally planned to become a children's librarian but ended up working mostly with library IT systems. That’s where I discovered my passion and made the transition into tech!</p>
-
-<!--
-**satumainen/satumainen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
