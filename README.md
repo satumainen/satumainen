@@ -10,9 +10,9 @@ I help teams build software that works for real people. I combine systematic tes
 - **Data quality:** My master's thesis explores automated validation of research publication data.
 
 ## 🛠️ Tools & skills
-- **Testing:** Robot Framework · pytest · JUnit · Cucumber · Xray · exploratory testing (SBTM) · Postman · SoapUI
+- **Testing:** Robot Framework · pytest · JUnit · Cucumber · Xray · exploratory testing (SBTM)
 - **Programming & data:** Python · Java · SQL · Pandas · machine learning
-- **Tools:** Git & GitHub · Azure DevOps · Figma · JetBrains IDEs
+- **Tools:** Git & GitHub · Azure DevOps · Figma · JetBrains IDEs · Postman · SoapUI
 
 ## 📚 Currently learning
 - CI/CD with GitHub Actions
