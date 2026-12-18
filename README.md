@@ -16,7 +16,7 @@ I help teams build software that works for real people. I combine systematic tes
 
 ## 📚 Currently learning
 - CI/CD with GitHub Actions
-- Robot Framework at scale (working towards RFCP)
+- Robot Framework 
 - BBST® Bug Advocacy
 
 ## 🏅 Certifications
