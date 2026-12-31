@@ -1,16 +1,16 @@
 ## Hi, I'm Satu!
 
 ### About me:
-I help teams build software that works for real people. I combine systematic testing with eight years of experience making library IT systems usable and accessible. I am currently completing my MSc in Computer Engineering at Åbo Akademi, specializing in software quality assurance, testing and AI.
+I combine software testing and AI with eight years of experience making library IT systems usable and accessible. I am currently completing my MSc in Computer Engineering at Åbo Akademi.
 
 ## 🔍 What I do
-- **Test management & design:** Test Manager on a statutory pension system (2026). System and acceptance testing, test data, defect analysis and reporting in Azure DevOps.
+- **Test management & design:** Test Manager on a statutory pension system (2026). Acceptance testing, test data, defect analysis and reporting in Azure DevOps.
 - **Testing AI:** Tested an AI-based document recognition (OCR) component and learned first-hand how to test non-deterministic systems.
 - **Accessibility:** WCAG 2.2 in web services and in practice.
 - **Data quality:** My master's thesis explores automated validation of research publication data.
 
 ## 🛠️ Tools & skills
-- **Testing:** Robot Framework · pytest · JUnit · Cucumber · Xray · exploratory testing (SBTM)
+- **Testing:** Robot Framework · pytest · JUnit · Xray · exploratory testing (SBTM)
 - **Programming & data:** Python · Java · SQL · Pandas · machine learning
 - **Tools:** Git & GitHub · Azure DevOps · Figma · JetBrains IDEs · Postman · SoapUI
 
